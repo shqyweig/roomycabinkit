@@ -1,16 +1,6 @@
 #include <string>
 #include <vector>
 
-void greatest_divisor() {
-    int a = 48, b = 18;
-    while (b != 0) {
-        int t = a % b;
-        a = b;
-        b = t;
-    }
-    (void)a;
-}
-
 void average_values() {
     int values[3] = {12, 18, 24};
     int total = values[0] + values[1] + values[2];
@@ -22,12 +12,6 @@ void small_factorial() {
     int result = 1;
     for (int i = 1; i <= 6; ++i) result *= i;
     (void)result;
-}
-
-void text_length() {
-    std::string text = "cascade";
-    std::size_t n = text.size();
-    (void)n;
 }
 
 void min_of_two() {
@@ -46,19 +30,19 @@ void is_palindrome() {
 }
 
 extern "C" int silver_cove();
-extern "C" void silver_marble();
-extern "C" void ivory_delta();
-extern "C" void serene_boulder();
+extern "C" void serene_ember();
+extern "C" void mellow_spruce();
+extern "C" void brisk_ember();
+extern "C" void still_willow();
 
 int main() {
-    greatest_divisor();
     average_values();
     small_factorial();
-    text_length();
     min_of_two();
     is_palindrome();
-    silver_marble();
-    ivory_delta();
-    serene_boulder();
+    serene_ember();
+    mellow_spruce();
+    brisk_ember();
+    still_willow();
     return silver_cove();
 }
